@@ -1,3 +1,9 @@
+# Intellij
+*.ipr
+*.iml
+*.iws
+.idea/
+
 # Logs
 logs
 *.log
